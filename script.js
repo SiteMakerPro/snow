@@ -8,6 +8,9 @@ function spawnSnowflake() {
 
 	snowflake.style.left = Math.random() * window.innerWidth + 'px';
 
+	const colors = ['red', 'white', 'blue'];
+	snowflake.style.color = colors[Math.floor(Math.random() * colors.length)];
+
 	snowflakesContainer.appendChild(snowflake);
 
 	setTimeout(() => snowflake.remove(), 5000);
